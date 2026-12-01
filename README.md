@@ -28,6 +28,7 @@
 
 ### Other projects
 
+- [Password Strength Analyzer](https://github.com/Hasni08/password-analyzer) — vanilla JS security tool: entropy scoring, dictionary/pattern detection, crack-time estimates · [live](https://hasnih08.github.io/password-analyzer/)
 - [Library Management System](https://github.com/Hasni08/Library-Management-System-SDA) — Java, software design & architecture
 - [Hospital Management System](https://github.com/Hasni08/HospitalManagementSystem) — PHP + SQL Server (patients, staff, wards, records)
 - [Mini Game Management System](https://github.com/Hasni08/MiniGameManagementSystem) — C++ / SFML (Wordle + Hangman)
