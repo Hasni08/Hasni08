@@ -1,15 +1,49 @@
-### Hassan Javaid — CS @ FAST-NUCES Islamabad
+<div align="center">
 
-I build AI systems and apps that survive real use: evals, guardrails, deployment.
+# Hi, I'm Hassan Javaid
 
-**Selected work**
-- **[GigBid](https://github.com/Hasni08/GigBid-Human-in-the-Loop-Multi-Agent-Freelancer-Copilot)** — human-in-the-loop multi-agent freelancer copilot: LangGraph, 3 MCP servers, portfolio RAG, bounded critic loop, approval studio
-- **[Agentic-Shield](https://github.com/Hasni08/Agentic-Shield-Autonomous-Agent-Orchestrated-Byzantine-Robust-Federated-Learning-for-IoT-Intrusion)** — agent-orchestrated, Byzantine-robust federated learning for IoT intrusion detection
-- **[RankForge](https://github.com/Hasni08/An-AI-powered-SEO-and-affiliate-content-platform-built-for-an-AI-Design-to-Production-hackathon)** *(group project)* — AI SEO + affiliate content platform, live on Vercel: [rank-forge-agentic.vercel.app](https://rank-forge-agentic.vercel.app)
-- **[Data Quality Investigation Agent](https://github.com/Hasni08/An-AI-powered-tool-that-analyzes-CSV-datasets-detects-data-quality-issues-and-generates-report)** — CSV diagnostics with a bounded agent loop and full tool-call traces: [data-quality-agent-neon.vercel.app](https://data-quality-agent-neon.vercel.app)
-- **QanoonArena** *(group project)* — legal QA chatbot: QLoRA SFT/DPO fine-tune + eval harness
-- **[GymBuddy](https://github.com/Hasni08/GymBuddy)** — Expo/React Native fitness app: offline-first SQLite, Firebase sync
+**CS student @ FAST-NUCES Islamabad** — I build AI systems and apps that survive real use: evals, guardrails, deployment.
 
-**Stack** Python · LangGraph · FastAPI · React Native · Firebase · SQL · Java · C++ · C# · Unity
+[![RankForge — Live](https://img.shields.io/badge/RankForge-LIVE-2ea44f?style=for-the-badge)](https://rank-forge-agentic.vercel.app)
+[![Data Quality Agent — Live](https://img.shields.io/badge/Data%20Quality%20Agent-LIVE-2ea44f?style=for-the-badge)](https://data-quality-agent-neon.vercel.app)
+[![GigBid](https://img.shields.io/badge/GigBid-LangGraph%20%C2%B7%20MCP%20%C2%B7%20RAG-7c3aed?style=for-the-badge)](https://github.com/Hasni08/GigBid-Human-in-the-Loop-Multi-Agent-Freelancer-Copilot)
+
+</div>
+
+---
+
+### Selected work
+
+| Project | What it does | Links |
+|:--|:--|:--|
+| **GigBid** | Human-in-the-loop multi-agent freelancer copilot — LangGraph orchestrating 3 MCP servers, portfolio RAG, bounded critic loop, approval gate | [code](https://github.com/Hasni08/GigBid-Human-in-the-Loop-Multi-Agent-Freelancer-Copilot) |
+| **Agentic-Shield** | Agent-orchestrated, Byzantine-robust federated learning for adaptive IoT intrusion detection | [code](https://github.com/Hasni08/Agentic-Shield-Autonomous-Agent-Orchestrated-Byzantine-Robust-Federated-Learning-for-IoT-Intrusion) |
+| **RankForge** *(group project)* | AI SEO + affiliate content platform — keyword research, article writing, fact-checking, affiliate links | [live](https://rank-forge-agentic.vercel.app) · [code](https://github.com/Hasni08/An-AI-powered-SEO-and-affiliate-content-platform-built-for-an-AI-Design-to-Production-hackathon) |
+| **Data Quality Investigation Agent** | CSV diagnostics with a bounded agent loop and a full tool-call trace — the model proposes, the application validates | [live](https://data-quality-agent-neon.vercel.app) · [code](https://github.com/Hasni08/An-AI-powered-tool-that-analyzes-CSV-datasets-detects-data-quality-issues-and-generates-report) |
+| **QanoonArena** *(group project)* | Legal QA chatbot — QLoRA SFT/DPO fine-tune of Qwen3-4B, citation checker, eval harness behind a CI gate | — |
+| **GymBuddy** | Expo/React Native fitness app — offline-first SQLite, Firebase sync, progressive-overload tracking | [code](https://github.com/Hasni08/GymBuddy) |
+
+---
+
+### Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)
+
+---
+
+<div align="center">
+
+**Evals over vibes. Guardrails over demos.**
 
 Open to full-time software engineering roles after graduation.
+
+</div>
