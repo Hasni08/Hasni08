@@ -19,10 +19,14 @@
 | **GigBid** | Human-in-the-loop multi-agent freelancer copilot — LangGraph orchestrating 3 MCP servers, portfolio RAG, bounded critic loop, approval gate | [code](https://github.com/Hasni08/GigBid-Human-in-the-Loop-Multi-Agent-Freelancer-Copilot) |
 | **Agentic-Shield** | Agent-orchestrated, Byzantine-robust federated learning for adaptive IoT intrusion detection | [code](https://github.com/Hasni08/Agentic-Shield-Autonomous-Agent-Orchestrated-Byzantine-Robust-Federated-Learning-for-IoT-Intrusion) |
 | **RankForge** *(group project)* | AI SEO + affiliate content platform — keyword research, article writing, fact-checking, affiliate links | [live](https://rank-forge-agentic.vercel.app) · [code](https://github.com/Hasni08/An-AI-powered-SEO-and-affiliate-content-platform-built-for-an-AI-Design-to-Production-hackathon) |
-| **Data Quality Investigation Agent** | CSV diagnostics with a bounded agent loop and a full tool-call trace — the model proposes, the application validates | [live](https://data-quality-agent-neon.vercel.app) · [code](https://github.com/Hasni08/An-AI-powered-tool-that-analyzes-CSV-datasets-detects-data-quality-issues-and-generates-report) |
+| **Data Quality Investigation Agent** | CSV diagnostics with a bounded agent loop and a full tool-call trace — the model proposes, the application validates | [live](https://data-quality-agent-neon.vercel.app) · [code](https://github.com/Hasni08/An-AI-powered-CSV-data-issues-detection-agent) |
 | **QanoonArena** *(group project)* | Legal QA chatbot — QLoRA SFT/DPO fine-tune of Qwen3-4B, citation checker, eval harness behind a CI gate | [code](https://github.com/FatimaSohailll/QanoonArena) *(collaborator)* |
 | **GymBuddy** | Expo/React Native fitness app — offline-first SQLite, Firebase sync, progressive-overload tracking | [code](https://github.com/Hasni08/GymBuddy) |
 | **Roll a Ball** *(5th semester · Unity/C#)* | 3D ball-rolling game — 5 levels, scoring pickups, a hidden enemy among the rewards, music and SFX; playable Windows build | [code](https://github.com/Hasni08/RollingBall3D) · [play](https://github.com/Hasni08/RollingBall3D/releases/latest) |
+
+### Other projects
+
+[Library Management System](https://github.com/Hasni08/Library-Management-System-SDA) *(Java, software design & architecture)* · [Hospital Management System](https://github.com/Hasni08/HospitalManagementSystem) *(PHP + SQL Server — patients, staff, wards, records)* · [Mini Game Management System](https://github.com/Hasni08/MiniGameManagementSystem) *(C++ / SFML — Wordle + Hangman)* · [2D Platformer](https://github.com/Hasni08/2DPlatformer) *(C# / Unity)*
 
 ---
 
