@@ -24,6 +24,8 @@
 | **GymBuddy** | Expo/React Native fitness app — offline-first SQLite, Firebase sync, progressive-overload tracking | [code](https://github.com/Hasni08/GymBuddy) |
 | **Roll a Ball** *(5th semester · Unity/C#)* | 3D ball-rolling game — 5 levels, scoring pickups, a hidden enemy among the rewards, music and SFX; playable Windows build | [code](https://github.com/Hasni08/RollingBall3D) · [play](https://github.com/Hasni08/RollingBall3D/releases/latest) |
 
+> **RankForge demo login:** `benny` / `benny1234` — [try it live](https://rank-forge-agentic.vercel.app/login)
+
 ### Other projects
 
 - [Library Management System](https://github.com/Hasni08/Library-Management-System-SDA) — Java, software design & architecture
