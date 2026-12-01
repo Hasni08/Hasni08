@@ -26,7 +26,10 @@
 
 ### Other projects
 
-[Library Management System](https://github.com/Hasni08/Library-Management-System-SDA) *(Java, software design & architecture)* · [Hospital Management System](https://github.com/Hasni08/HospitalManagementSystem) *(PHP + SQL Server — patients, staff, wards, records)* · [Mini Game Management System](https://github.com/Hasni08/MiniGameManagementSystem) *(C++ / SFML — Wordle + Hangman)* · [2D Platformer](https://github.com/Hasni08/2DPlatformer) *(C# / Unity)*
+- [Library Management System](https://github.com/Hasni08/Library-Management-System-SDA) — Java, software design & architecture
+- [Hospital Management System](https://github.com/Hasni08/HospitalManagementSystem) — PHP + SQL Server (patients, staff, wards, records)
+- [Mini Game Management System](https://github.com/Hasni08/MiniGameManagementSystem) — C++ / SFML (Wordle + Hangman)
+- [2D Platformer](https://github.com/Hasni08/2DPlatformer) — C# / Unity
 
 ---
 
