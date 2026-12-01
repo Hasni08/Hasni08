@@ -22,6 +22,7 @@
 | **Data Quality Investigation Agent** | CSV diagnostics with a bounded agent loop and a full tool-call trace — the model proposes, the application validates | [live](https://data-quality-agent-neon.vercel.app) · [code](https://github.com/Hasni08/An-AI-powered-tool-that-analyzes-CSV-datasets-detects-data-quality-issues-and-generates-report) |
 | **QanoonArena** *(group project)* | Legal QA chatbot — QLoRA SFT/DPO fine-tune of Qwen3-4B, citation checker, eval harness behind a CI gate | [code](https://github.com/FatimaSohailll/QanoonArena) *(collaborator)* |
 | **GymBuddy** | Expo/React Native fitness app — offline-first SQLite, Firebase sync, progressive-overload tracking | [code](https://github.com/Hasni08/GymBuddy) |
+| **Roll a Ball** *(5th semester · Unity/C#)* | 3D ball-rolling game — 5 levels, scoring pickups, a hidden enemy among the rewards, music and SFX; playable Windows build | [code](https://github.com/Hasni08/RollingBall3D) · [play](https://github.com/Hasni08/RollingBall3D/releases/latest) |
 
 ---
 
